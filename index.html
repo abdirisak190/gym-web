@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Training Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">TRAINING <span>STUDIO</span></a>
+
+      <input type="checkbox" id="menu-toggle">
+      <label for="menu-toggle" class="menu-icon" aria-label="Open or close menu">
+        <i class="fa-solid fa-bars open-icon"></i>
+        <i class="fa-solid fa-xmark close-icon"></i>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#classes">CLASSES</a></li>
+        <li><a href="#schedule">SCHEDULES</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+        <li><a href="#contact" class="signup">SIGN UP</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h4>WORK HARDER, GET STRONGER</h4>
+      <h1>EASY WITH OUR <span>GYM</span></h1>
+      <a href="#about" class="btn">BECOME A MEMBER</a>
+    </div>
+  </section>
+
+  <!-- ABOUT / PROGRAMS -->
+  <section class="section container" id="about">
+    <div class="section-title">
+      <h2>CHOOSE <span>PROGRAM</span></h2>
+      <div class="line"></div>
+      <p>Build your strength and improve your fitness with our professional training programs.</p>
+    </div>
+
+    <div class="program-grid">
+      <article class="program">
+        <div class="program-icon"><i class="fa-solid fa-dumbbell"></i></div>
+        <div><h3>Basic Fitness</h3><p>Start your fitness journey with our basic training programs.</p><a href="#classes">DISCOVER MORE</a></div>
+      </article>
+      <article class="program">
+        <div class="program-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+        <div><h3>Advanced Muscle</h3><p>Improve your strength with our advanced fitness sessions.</p><a href="#classes">DISCOVER MORE</a></div>
+      </article>
+      <article class="program">
+        <div class="program-icon"><i class="fa-solid fa-person-running"></i></div>
+        <div><h3>New Gym Training</h3><p>Train with professional instructors and improve your skills.</p><a href="#classes">DISCOVER MORE</a></div>
+      </article>
+      <article class="program">
+        <div class="program-icon"><i class="fa-solid fa-spa"></i></div>
+        <div><h3>Yoga Training</h3><p>Enjoy balanced movement, flexibility and relaxation.</p><a href="#classes">DISCOVER MORE</a></div>
+      </article>
+      <article class="program">
+        <div class="program-icon"><i class="fa-solid fa-weight-hanging"></i></div>
+        <div><h3>Basic Muscle Course</h3><p>Learn the fundamentals of strength training.</p><a href="#classes">DISCOVER MORE</a></div>
+      </article>
+      <article class="program">
+        <div class="program-icon"><i class="fa-solid fa-bullseye"></i></div>
+        <div><h3>Body Building</h3><p>Discover structured training with our fitness team.</p><a href="#classes">DISCOVER MORE</a></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section class="cta">
+    <div class="container cta-content">
+      <h2>DON'T <span>THINK</span>, BEGIN <span>TODAY!</span></h2>
+      <p>Join our training studio and discover a better fitness experience.</p>
+      <a href="#contact" class="btn">BECOME A MEMBER</a>
+    </div>
+  </section>
+
+  <!-- OUR CLASSES -->
+  <section class="section container" id="classes">
+    <div class="section-title">
+      <h2>OUR <span>CLASSES</span></h2>
+      <div class="line"></div>
+      <p>Choose from our professional fitness classes.</p>
+    </div>
+
+    <div class="classes-layout">
+      <div class="class-menu">
+        <a class="class-tab active" href="#class-details"><i class="fa-solid fa-dumbbell"></i><h3>First Training Class</h3></a>
+        <a class="class-tab" href="#class-details"><i class="fa-solid fa-dumbbell"></i><h3>Second Training Class</h3></a>
+        <a class="class-tab" href="#class-details"><i class="fa-solid fa-dumbbell"></i><h3>Third Training Class</h3></a>
+        <a class="class-tab" href="#class-details"><i class="fa-solid fa-dumbbell"></i><h3>Fourth Training Class</h3></a>
+        <a href="#schedule" class="btn">VIEW ALL SCHEDULES</a>
+      </div>
+
+      <div class="class-details" id="class-details">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200" alt="Gym training equipment">
+        <h3>First Training Class</h3>
+        <p>Phasellus convallis mauris sed elementum vulputate. Donec posuere leo sed dui eleifend hendrerit. Sed suscipit suscipit erat, sed vehicula ligula. Aliquam ut sem fermentum sem tincidunt lacinia gravida aliquam nunc. Morbi quis erat imperdiet, molestie nunc ut, accumsan diam.</p>
+        <a href="#schedule" class="btn">VIEW SCHEDULE</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section class="schedule" id="schedule">
+    <div class="container">
+      <div class="section-title white-title">
+        <h2>CLASSES <span>SCHEDULE</span></h2>
+        <div class="line"></div>
+        <p>Check out our weekly training schedule.</p>
+      </div>
+      <div class="schedule-table">
+        <table>
+          <thead><tr><th>Class</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th></tr></thead>
+          <tbody>
+            <tr><td>Fitness</td><td>10:00 AM</td><td>—</td><td>10:00 AM</td><td>—</td><td>10:00 AM</td></tr>
+            <tr><td>Muscle Training</td><td>—</td><td>11:00 AM</td><td>—</td><td>11:00 AM</td><td>—</td></tr>
+            <tr><td>Yoga</td><td>2:00 PM</td><td>2:00 PM</td><td>—</td><td>2:00 PM</td><td>—</td></tr>
+            <tr><td>Body Building</td><td>—</td><td>4:00 PM</td><td>4:00 PM</td><td>—</td><td>4:00 PM</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINERS -->
+  <section class="section container" id="trainers">
+    <div class="section-title">
+      <h2>EXPERT <span>TRAINERS</span></h2>
+      <div class="line"></div>
+      <p>Meet our professional training team.</p>
+    </div>
+
+    <div class="trainer-grid">
+      <article class="trainer">
+        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=700" alt="Strength trainer">
+        <small>Strength Trainer</small><h3>Bret D. Bowers</h3>
+        <p>Bitters cliche tattooed 8-bit distillery mustache. Keytar succulents gluten-free vegan church-key pour-over seitan flannel.</p>
+        <div class="social"><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a><a href="#" aria-label="Behance"><i class="fa-brands fa-behance"></i></a></div>
+      </article>
+      <article class="trainer">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=700" alt="Muscle trainer">
+        <small>Muscle Trainer</small><h3>Hector T. Daigl</h3>
+        <p>Bitters cliche tattooed 8-bit distillery mustache. Keytar succulents gluten-free vegan church-key pour-over seitan flannel.</p>
+        <div class="social"><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a><a href="#" aria-label="Behance"><i class="fa-brands fa-behance"></i></a></div>
+      </article>
+      <article class="trainer">
+        <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=700" alt="Power trainer">
+        <small>Power Trainer</small><h3>Paul D. Newman</h3>
+        <p>Bitters cliche tattooed 8-bit distillery mustache. Keytar succulents gluten-free vegan church-key pour-over seitan flannel.</p>
+        <div class="social"><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a><a href="#" aria-label="Behance"><i class="fa-brands fa-behance"></i></a></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT: MAP + FORM -->
+  <section class="contact" id="contact">
+    <div class="contact-map">
+      <iframe
+        src="https://maps.google.com/maps?q=-23.0123264,-43.3852957&z=15&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Map of Av. Lúcio Costa, Rio de Janeiro, Brazil">
+      </iframe>
+    </div>
+
+    <div class="contact-form">
+      <h2>CONTACT <span>US</span></h2>
+      <div class="line"></div>
+      <form action="#" method="post">
+        <div class="input-row">
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="email" name="email" placeholder="Your Email" required>
+        </div>
+        <input type="text" name="subject" placeholder="Subject" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">SEND MESSAGE</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Copyright © 2026 Training Studio. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
